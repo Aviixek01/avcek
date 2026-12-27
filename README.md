@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2942-find-words-containing-character](https://github.com/Aviixek01/avcek/tree/master/2942-find-words-containing-character) |
 | [3498-reverse-degree-of-a-string](https://github.com/Aviixek01/avcek/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aviixek01/avcek/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Aviixek01/avcek/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Aviixek01/avcek/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Aviixek01/avcek/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Aviixek01/avcek/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Aviixek01/avcek/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Aviixek01/avcek/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/Aviixek01/avcek/tree/master/2652-sum-multiples) |
 | [3360-stone-removal-game](https://github.com/Aviixek01/avcek/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Aviixek01/avcek/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
